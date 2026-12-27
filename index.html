@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pick colors from any image — HEX, RGB and HSL values, palette history, all in your browser."><title>Image Color Picker</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="wrap"><header class="hero"><span class="badge">🎨 Design tool · Runs locally</span><h1>Image <span>Color Picker</span></h1><p>Drop in a photo and click anywhere to grab its color.<br><em>Thả ảnh vào rồi bấm vào bất kỳ điểm nào để lấy mã màu.</em></p>
+<div class="stats"><div class="stat"><b id="statHex">#000000</b><span>picked color</span></div><div class="stat"><b id="statCount">0</b><span>colors picked</span></div><div class="stat"><b id="statSize">sample</b><span>image</span></div></div></header>
+<main><section class="card"><div class="row"><div><label for="fileInput">Choose an image (or drag &amp; drop it onto the canvas)</label>
+<input type="file" id="fileInput" accept="image/*"></div><button class="ghost" id="sampleBtn" type="button">Use sample artwork</button></div></section>
+<section class="card"><canvas id="canvas" width="920" height="460"></canvas></section>
+<section class="card"><div class="grid"><div class="swatch" id="swatch"></div><div>
+<p class="mono" id="hexOut">HEX —</p><p class="mono" id="rgbOut">RGB —</p><p class="mono" id="hslOut">HSL —</p>
+<div class="row"><button id="copyBtn" type="button">Copy HEX</button><button class="ghost" id="copyPaletteBtn" type="button">Copy palette</button></div>
+</div></div><h3>Palette</h3><div id="palette"></div></section></main><footer>Runs entirely in your browser — nothing is uploaded or sent anywhere.</footer></div>
+<script src="app.js"></script></body></html>
